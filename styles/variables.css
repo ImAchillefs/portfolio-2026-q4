@@ -1,3 +1,5 @@
-root {
-
+:root {
+	/* example variables */
+	--color-variable-example: orange;
+	--background-color-example: var(--color-variable-example);
 }
