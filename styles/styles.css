@@ -2,11 +2,6 @@
 @import url("reset.css");
 @import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&display=swap');
 
-html, *, *:before, *:after {
-	box-sizing: border-box;
-  font-family: "intel one mono", monospace;
-}
-
 /* Respect people who prefer less motion. */
 @media (prefers-reduced-motion: reduce) {
   .button {
@@ -14,10 +9,20 @@ html, *, *:before, *:after {
   }
 }
 
+html, *, *:before, *:after {
+	box-sizing: border-box;
+  font-family: "intel one mono", monospace;
+}
+
 .body {
   background-color: var(--clr-bg-dark);
   color: var(--clr-txt-light);
 }
+
+
+/* =================================================================
+*   FONT SIZING
+*  ================================================================= */
 
 h1 {
   font-size: var(--size-txt-h1);
@@ -51,13 +56,19 @@ a {
   font-size: var(--size-txt-link);
 }
 
-smal {
+small {
   font-size: var(--size-txt-small);
 }
 
 caption {
   font-size: var(--size-txt-caption);
 }
+
+/* =================================================================
+*   SPACING CLASSES
+*  ================================================================= */
+
+/* MARGIN SPACING */
 
 .margin-xxs {
   margin: var(--size-spacing-xxs);
@@ -91,6 +102,72 @@ caption {
   margin: var(--size-spacing-h);
 }
 
+.margin-vertical-xxs {
+  margin: var(--size-spacing-xxs) 0;
+}
+
+.margin-vertical-xs {
+  margin: var(--size-spacing-xs) 0;
+}
+
+.margin-vertical-s {
+  margin: var(--size-spacing-s) 0;
+}
+
+.margin-vertical-m {
+  margin: var(--size-spacing-m) 0;
+}
+
+.margin-vertical-l {
+  margin: var(--size-spacing-l) 0;
+}
+
+.margin-vertical-xl {
+  margin: var(--size-spacing-xl) 0;
+}
+
+.margin-vertical-xxl {
+  margin: var(--size-spacing-xxl) 0;
+}
+
+.margin-vertical-h {
+  margin: var(--size-spacing-h) 0;
+}
+
+.margin-horizontal-xxs {
+  margin: 0 var(--size-spacing-xxs);
+}
+
+.margin-horizontal-xs {
+  margin: 0 var(--size-spacing-xs);
+}
+
+.margin-horizontal-s {
+  margin: 0 var(--size-spacing-s);
+}
+
+.margin-horizontal-m {
+  margin: 0 var(--size-spacing-m);
+}
+
+.margin-horizontal-l {
+  margin: 0 var(--size-spacing-l);
+}
+
+.margin-horizontal-xl {
+  margin: 0 var(--size-spacing-xl);
+}
+
+.margin-horizontal-xxl {
+  margin: 0 var(--size-spacing-xxl);
+}
+
+.margin-horizontal-h {
+  margin: 0 var(--size-spacing-h);
+}
+
+/* PADDING SPACING */
+
 .padding-xxs {
   padding: var(--size-spacing-xxs);
 }
@@ -122,6 +199,72 @@ caption {
 .padding-h {
   padding: var(--size-spacing-h);
 }
+
+.padding-vertical-xxs {
+  padding: var(--size-spacing-xxs) 0;
+}
+
+.padding-vertical-xs {
+  padding: var(--size-spacing-xs) 0;
+}
+
+.padding-vertical-s {
+  padding: var(--size-spacing-s) 0;
+}
+
+.padding-vertical-m {
+  padding: var(--size-spacing-m) 0;
+}
+
+.padding-vertical-l {
+  padding: var(--size-spacing-l) 0;
+}
+
+.padding-vertical-xl {
+  padding: var(--size-spacing-xl) 0;
+}
+
+.padding-vertical-xxl {
+  padding: var(--size-spacing-xxl) 0;
+}
+
+.padding-vertical-h {
+  padding: var(--size-spacing-h) 0;
+}
+
+.padding-horizontal-xxs {
+  padding: 0 var(--size-spacing-xxs);
+}
+
+.padding-horizontal-xs {
+  padding: 0 var(--size-spacing-xs);
+}
+
+.padding-horizontal-s {
+  padding: 0 var(--size-spacing-s);
+}
+
+.padding-horizontal-m {
+  padding: 0 var(--size-spacing-m);
+}
+
+.padding-horizontal-l {
+  padding: 0 var(--size-spacing-l);
+}
+
+.padding-horizontal-xl {
+  padding: 0 var(--size-spacing-xl);
+}
+
+.padding-horizontal-xxl {
+  padding: 0 var(--size-spacing-xxl);
+}
+
+.padding-horizontal-h {
+  padding: 0 var(--size-spacing-h);
+}
+
+/* GAP SPACING */
 
 .gap-xxs {
   gap: var(--size-spacing-xxs);
@@ -155,7 +298,16 @@ caption {
   gap: var(--size-spacing-h);
 }
 
+
+
+
+
+
+
+
 .aside--hero_wrapper {
   display: flex;
   flex-direction: column;
 }
+
+
