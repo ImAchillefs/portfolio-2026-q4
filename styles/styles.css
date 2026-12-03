@@ -1,5 +1,9 @@
+@import url("variables.css");
+@import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&display=swap');
+
 html, *, *:before, *:after {
 	box-sizing: border-box;
+  font-family: "intel one mono", monospace;
 }
 
 /* Respect people who prefer less motion. */
@@ -8,5 +12,51 @@ html, *, *:before, *:after {
     transition: none;
   }
 }
+
+.body {
+  background-color: var(--clr-bg-dark);
+  color: var(--clr-txt-light);
+}
+
+h1 {
+  font-size: var(--size-txt-h1);
+}
+
+h2 {
+  font-size: var(--size-txt-h2);
+}
+
+h3 {
+  font-size: var(--size-txt-h3);
+}
+
+h4 {
+  font-size: var(--size-txt-h4);
+}
+
+h5 {
+  font-size: var(--size-txt-h5);
+}
+
+h6 {
+  font-size: var(--size-txt-h6);
+}
+
+p {
+  font-size: var(--size-txt-body);
+}
+
+a {
+  font-size: var(--size-txt-link);
+}
+
+smal {
+  font-size: var(--size-txt-small);
+}
+
+caption {
+  font-size: var(--size-txt-caption);
+}
+
 
 
