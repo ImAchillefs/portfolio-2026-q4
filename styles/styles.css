@@ -17,6 +17,8 @@ html, *, *:before, *:after {
 .body {
   background-color: var(--clr-bg-dark);
   color: var(--clr-txt-light);
+  height: 100vh;
+  width: 100vw;
 }
 
 
@@ -297,6 +299,9 @@ caption {
   padding-right: var(--size-spacing-h);
 }
 
+.padding-left-xxh {
+  padding-left: 5rem;
+}
 
 /* GAP SPACING */
 
@@ -337,6 +342,21 @@ caption {
 }
 
 
+.aside {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.aside--header {}
+
+.aside--section_wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 2;
+}
+
 .aside--hero_wrapper {
   display: flex;
   flex-direction: column;
@@ -347,10 +367,14 @@ caption {
   flex-direction: column;
 }
 
-.footer--socials_wrapper {
-  display: flex;
+.aside--nav_links {
+  font-size: var(--size-txt-h3);
 }
 
 .footer {
   display: flex;
+  justify-content: space-between;
 }
+
+.footer--socials_wrapper {}
+
