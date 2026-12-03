@@ -16,59 +16,77 @@
 	--clr-txt-dark: var(--clr-primary-dark);
 	--clr-txt-light: var(--clr-primary-light);
 
+}
 
-	/* sizes and spacing */
 
-	/* mobile */
-	--spacing-mobile-xxs: 0.25rem /* 4px*/
-	--spacing-mobile-xs: 0.5rem /* 8px*/
-	--spacing-mobile-s: 0.75rem /* 12px*/
-	--spacing-mobile-m: 1rem /* 16px*/
-	--spacing-mobile-l: 1.25rem /* 20px*/
-	--spacing-mobile-xl: 1.5rem /* 24px*/
-	--spacing-mobile-xxl: 1.75rem /* 28px*/
-	--spacing-mobile-h: 2rem /* 32px*/
+/* ==========================================================
+     MOBILE - sizes and spacing 
+   ========================================================== */
 
-	/* desktop */
-	--spacing-desktop-xxs: 0.25rem /* 4px*/
-	--spacing-desktop-xs: 0.5rem /* 8px*/
-	--spacing-desktop-s: 1rem /* 16px*/
-	--spacing-desktop-m: 2rem /* 32px*/
-	--spacing-desktop-l: 3rem /* 48px*/
-	--spacing-desktop-xl: 4rem /* 64px*/
-	--spacing-desktop-xxl: 5rem /* 80px*/
-	--spacing-desktop-h: 7.5rem /* 120px*/
+@media (max-width: 768px) {
+	:root {
+
+	--size-spacing-xxs: 0.25rem /* 4px*/
+	--size-spacing-xs: 0.5rem /* 8px*/
+	--size-spacing-s: 0.75rem /* 12px*/
+	--size-spacing-m: 1rem /* 16px*/
+	--size-spacing-l: 1.25rem /* 20px*/
+	--size-spacing-xl: 1.5rem /* 24px*/
+	--size-spacing-xxl: 1.75rem /* 28px*/
+	--size-spacing-h: 2rem /* 32px*/
+
+
+  /* Minor third (1.200) · largest → smallest */
+
+	  --size-txt-h1:         2.986rem; /* ~47.8px */
+	  --size-txt-h2:         2.488rem; /* ~39.8px */
+	  --size-txt-h3:         2.074rem; /* ~33.2px */
+	  --size-txt-h4:         1.728rem; /* ~27.6px */
+	  --size-txt-h5:         1.44rem;  /* ~23px   */
+	  --size-txt-h6:         1.315rem; /* ~21px   – half-step */
+	  --size-txt-body-large: 1.2rem;   /* ~19.2px */
+	  --size-txt-body:       1rem;     /*  16px   */
+	  --size-txt-link:       var(--size-txt-body); /* 16px */
+	  --size-txt-small:      0.875rem; /*  14px   – floor */
+	  --size-txt-caption:    0.75rem;  /*  12px   – floor */
+	}
+}
+
+
 
 
   /* ==========================================================
-     MOBILE · Minor third (1.200) · largest → smallest
+     DESKTOP - size and spacing
      ========================================================== */
-	  --size-mobile-minor_third-h1:         2.986rem; /* ~47.8px */
-	  --size-mobile-minor_third-h2:         2.488rem; /* ~39.8px */
-	  --size-mobile-minor_third-h3:         2.074rem; /* ~33.2px */
-	  --size-mobile-minor_third-h4:         1.728rem; /* ~27.6px */
-	  --size-mobile-minor_third-h5:         1.44rem;  /* ~23px   */
-	  --size-mobile-minor_third-h6:         1.315rem; /* ~21px   – half-step */
-	  --size-mobile-minor_third-body-large: 1.2rem;   /* ~19.2px */
-	  --size-mobile-minor_third-body:       1rem;     /*  16px   */
-	  --size-mobile-minor_third-link:       var(--size-mobile-minor_third-body); /* 16px */
-	  --size-mobile-minor_third-small:      0.875rem; /*  14px   – floor */
-	  --size-mobile-minor_third-caption:    0.75rem;  /*  12px   – floor */
+
+@media (min-width: 768px) {
+	:root {
+
+	--size-spacing-xxs: 0.25rem /* 4px*/
+	--size-spacing-xs: 0.5rem /* 8px*/
+	--size-spacing-s: 1rem /* 16px*/
+	--size-spacing-m: 2rem /* 32px*/
+	--size-spacing-l: 3rem /* 48px*/
+	--size-spacing-xl: 4rem /* 64px*/
+	--size-spacing-xxl: 5rem /* 80px*/
+	--size-spacing-h: 7.5rem /* 120px*/
+
 	
 	
-  /* ==========================================================
-     DESKTOP · Perfect fourth (1.333) · largest → smallest
-     h1 capped at step 5 · h4/h6 on half-steps (√1.333 ≈ 1.155)
-     ========================================================== */
-	  --size-perfect_fourth-h1:         4.214rem; /* ~67.4px */
-	  --size-perfect_fourth-h2:         3.160rem; /* ~50.6px */
-	  --size-perfect_fourth-h3:         2.370rem; /* ~37.9px */
-	  --size-perfect_fourth-h4:         2.053rem; /* ~32.8px – half-step */
-	  --size-perfect_fourth-h5:         1.778rem; /* ~28.4px */
-	  --size-perfect_fourth-h6:         1.540rem; /* ~24.6px – half-step */
-	  --size-perfect_fourth-body-large: 1.333rem; /* ~21.3px */
-	  --size-perfect_fourth-body:       1rem;     /*  16px   */
-	  --size-perfect_fourth-link:       var(--size-perfect_fourth-body); /* 16px */
-	  --size-perfect_fourth-small:      0.875rem; /*  14px   – floor */
-	  --size-perfect_fourth-caption:    0.75rem;  /*  12px   – floor (= step -1) */	
+     /* Perfect fourth (1.333) · largest → smallest
+     h1 capped at step 5 · h4/h6 on half-steps (√1.333 ≈ 1.155) */
+
+	  --size-txt-h1:         4.214rem; /* ~67.4px */
+	  --size-txt-h2:         3.160rem; /* ~50.6px */
+	  --size-txt-h3:         2.370rem; /* ~37.9px */
+	  --size-txt-h4:         2.053rem; /* ~32.8px – half-step */
+	  --size-txt-h5:         1.778rem; /* ~28.4px */
+	  --size-txt-h6:         1.540rem; /* ~24.6px – half-step */
+	  --size-txt-body-large: 1.333rem; /* ~21.3px */
+	  --size-txt-body:       1rem;     /*  16px   */
+	  --size-txt-link:       var(--size-txt-body); /* 16px */
+	  --size-txt-small:      0.875rem; /*  14px   – floor */
+	  --size-txt-caption:    0.75rem;  /*  12px   – floor (= step -1) */	
+
+	}
 }
