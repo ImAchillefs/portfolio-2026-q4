@@ -1,3 +1,12 @@
 html, *, *:before, *:after {
 	box-sizing: border-box;
 }
+
+/* Respect people who prefer less motion. */
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}
+
+
