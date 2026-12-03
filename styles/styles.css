@@ -1,4 +1,5 @@
 @import url("variables.css");
+@import url("reset.css");
 @import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&display=swap');
 
 html, *, *:before, *:after {
@@ -58,5 +59,103 @@ caption {
   font-size: var(--size-txt-caption);
 }
 
+.margin-xxs {
+  margin: var(--size-spacing-xxs);
+}
 
+.margin-xs {
+  margin: var(--size-spacing-xs);
+}
 
+.margin-s {
+  margin: var(--size-spacing-s);
+}
+
+.margin-m {
+  margin: var(--size-spacing-m);
+}
+
+.margin-l {
+  margin: var(--size-spacing-l);
+}
+
+.margin-xl {
+  margin: var(--size-spacing-xl);
+}
+
+.margin-xxl {
+  margin: var(--size-spacing-xxl);
+}
+
+.margin-h {
+  margin: var(--size-spacing-h);
+}
+
+.padding-xxs {
+  padding: var(--size-spacing-xxs);
+}
+
+.padding-xs {
+  padding: var(--size-spacing-xs);
+}
+
+.padding-s {
+  padding: var(--size-spacing-s);
+}
+
+.padding-m {
+  padding: var(--size-spacing-m);
+}
+
+.padding-l {
+  padding: var(--size-spacing-l);
+}
+
+.padding-xl {
+  padding: var(--size-spacing-xl);
+}
+
+.padding-xxl {
+  padding: var(--size-spacing-xxl);
+}
+
+.padding-h {
+  padding: var(--size-spacing-h);
+}
+
+.gap-xxs {
+  gap: var(--size-spacing-xxs);
+}
+
+.gap-xs {
+  gap: var(--size-spacing-xs);
+}
+
+.gap-s {
+  gap: var(--size-spacing-s);
+}
+
+.gap-m {
+  gap: var(--size-spacing-m);
+}
+
+.gap-l {
+  gap: var(--size-spacing-l);
+}
+
+.gap-xl {
+  gap: var(--size-spacing-xl);
+}
+
+.gap-xxl {
+  gap: var(--size-spacing-xxl);
+}
+
+.gap-h {
+  gap: var(--size-spacing-h);
+}
+
+.aside--hero_wrapper {
+  display: flex;
+  flex-direction: column;
+}
