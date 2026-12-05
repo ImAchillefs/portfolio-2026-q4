@@ -347,9 +347,12 @@ caption {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  border-right: 0.125rem solid var(--clr-border-light);
 }
 
-.aside--header {}
+.aside--header {
+  border-bottom: 0.125rem solid var(--clr-border-light);
+}
 
 .aside--section_wrapper {
   display: flex;
@@ -374,6 +377,7 @@ caption {
 .footer {
   display: flex;
   justify-content: space-between;
+  border-top: 0.125rem solid var(--clr-border-light);
 }
 
 .footer--socials_wrapper {}
