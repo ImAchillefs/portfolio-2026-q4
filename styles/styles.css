@@ -17,8 +17,8 @@ html, *, *:before, *:after {
 .body {
   background-color: var(--clr-bg-dark);
   color: var(--clr-txt-light);
-  min-height: 100vh;
-  min-width: 100vw;
+  min-height: 100svh;
+  min-width: 100svw;
 }
 
 
@@ -350,6 +350,8 @@ caption {
 
 .aside {
   min-height: 100vh;
+  max-height: 100vh;
+  height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -366,9 +368,11 @@ caption {
 }
 
 .aside--section_wrapper {
+  min-height: max-content;
+  max-height: 100vh;
+  flex: 1;
   display: flex;
   flex-direction: column;
-  flex: 1;
   align-items: flex-start;
 }
 
