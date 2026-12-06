@@ -17,8 +17,8 @@ html, *, *:before, *:after {
 .body {
   background-color: var(--clr-bg-dark);
   color: var(--clr-txt-light);
-  height: 100vh;
-  width: 100vw;
+  min-height: 100vh;
+  min-width: 100vw;
 }
 
 
@@ -28,42 +28,52 @@ html, *, *:before, *:after {
 
 h1 {
   font-size: var(--size-txt-h1);
+  font-weight: var(--bold);
 }
 
 h2 {
   font-size: var(--size-txt-h2);
+  font-weight: var(--bold);
 }
 
 h3 {
   font-size: var(--size-txt-h3);
+  font-weight: var(--bold);
 }
 
 h4 {
   font-size: var(--size-txt-h4);
+  font-weight: var(--bold);
 }
 
 h5 {
   font-size: var(--size-txt-h5);
+  font-weight: var(--bold);
 }
 
 h6 {
   font-size: var(--size-txt-h6);
+  font-weight: var(--bold);
 }
 
 p {
   font-size: var(--size-txt-body);
+  font-weight: var(--light);
 }
 
 a {
   font-size: var(--size-txt-link);
+  font-weight: var(--regular);
 }
 
 small {
   font-size: var(--size-txt-small);
+  font-weight: var(--light);
 }
 
 caption {
   font-size: var(--size-txt-caption);
+  font-weight: var(--regular);
 }
 
 /* =================================================================
@@ -337,13 +347,9 @@ caption {
   gap: var(--size-spacing-h);
 }
 
-.hide {
-  display: none;
-}
-
 
 .aside {
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -352,12 +358,24 @@ caption {
 
 .aside--header {
   border-bottom: 0.125rem solid var(--clr-border-light);
+  max-height: max-content;
+}
+
+#header--logo {
+  font-size: var(--size-txt-h5);
 }
 
 .aside--section_wrapper {
   display: flex;
   flex-direction: column;
-  flex-grow: 2;
+  flex: 1;
+  align-items: flex-start;
+}
+
+.aside--home_wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .aside--hero_wrapper {
@@ -371,14 +389,25 @@ caption {
 }
 
 .aside--nav_links {
-  font-size: var(--size-txt-h3);
+  font-size: var(--size-txt-h5);
+  font-weight: var(--light);
+}
+
+.aside--about_wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .footer {
   display: flex;
   justify-content: space-between;
   border-top: 0.125rem solid var(--clr-border-light);
+  max-height: max-content;
 }
 
 .footer--socials_wrapper {}
 
+.hide {
+  display: none;
+}

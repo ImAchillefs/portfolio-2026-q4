@@ -18,6 +18,13 @@
 	--clr-border-dark: var(--clr-primary-dark);
 	--clr-border-light: var(--clr-primary-light);
 
+
+  /* font-weigth */
+  --light: 300;
+  --regular: 400;
+  --medium: 500;
+  --semiBold: 600;
+  --bold: 700;
 }
 
 
