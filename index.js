@@ -22,7 +22,6 @@ let navLinkStatusObj = {
   containerAsideSectionPhotography: false,
   containerAsideSectionVideoEditing: false,
 }
-
 function navFunc(container) {
   navLinkStatusObj[0] = false;
   containerAsideSectionHome.classList.add("hide");
@@ -31,7 +30,7 @@ function navFunc(container) {
 }
 
 function homeFunc(obj) {
-  if (obj)
+  if (obj){}
 }
 
 
