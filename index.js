@@ -12,12 +12,12 @@ const navLinks = document.querySelectorAll(`a[href]`);
 for (let i = 0; i < navLinks.length; i++) {
 
   navLinks[i].addEventListener("click", (e) => {
+    e.preventDefault();
     let hrefIndex = e.target.href.split("/").length-1;
     let href = e.target.href.split("/")[hrefIndex];
     const homeLink = document.getElementById("container--aside_section--home");
     let container = document.getElementById(`container--aside_section--${href}`);
     let leaveHome = true;
-    e.preventDefault();
 
     if (leaveHome) {
       homeLink.classList.add("hide");
