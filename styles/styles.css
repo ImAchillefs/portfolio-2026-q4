@@ -355,10 +355,20 @@ caption {
 }
 
 
-.aside, .aside--section_wrapper, .aside--home_wrapper, .aside--hero_wrapper, .aside--nav_wrapper, .aside--about_wrapper, .aside--coding_wrapper, .aside--web_design_wrapper, .aside--photography_wrapper, .aside--video_editing_wrapper {
+.aside,
+.aside--section_wrapper,
+.aside--home_wrapper,
+.aside--hero_wrapper,
+.aside--nav_wrapper,
+.aside--about_wrapper,
+.aside--coding_wrapper,
+.aside--web_design_wrapper,
+.aside--photography_wrapper,
+.aside--video_editing_wrapper {
   display: flex;
   flex-direction: column;
 }
+
 
 .aside {
   min-height: 100svh;
@@ -388,10 +398,18 @@ caption {
   overflow-y: scroll
 }
 
+.aside--home_wrapper {}
+
+.aside--hero_wrapper {}
+
+.aside--nav_wrapper {}
+
 .aside--nav_links {
   font-size: var(--size-txt-h5);
   font-weight: var(--light);
 }
+
+.aside--about_wrapper {}
 
 .footer {
   flex-grow: 0;
