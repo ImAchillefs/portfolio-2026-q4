@@ -1,6 +1,9 @@
-const navLinks = document.querySelectorAll(`a[href]`);
-const homeLink = document.getElementById("container--aside_section--home");
 let tempContainer;
+const homeLink = document.getElementById("container--aside_section--home");
+const httpsLinks = document.querySelectorAll('a[href^="https://"]');
+const navLinks = [...document.querySelectorAll('a[href]')].filter(a => /^[a-zA-Z_-]+$/.test(a.getAttribute('href')));
+
+// Nav logic
 for (let i = 0; i < navLinks.length; i++) {
 
   navLinks[i].addEventListener("click", (e) => {
