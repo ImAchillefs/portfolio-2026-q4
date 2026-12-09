@@ -17,11 +17,9 @@ for (let i = 0; i < navLinks.length; i++) {
       homeLink.classList.add("hide");
       container.classList.remove("hide");
       tempContainer = container;
-      console.log("forward")
     } else {
       tempContainer.classList.add("hide");
       homeLink.classList.remove("hide");
-      console.log("back")
     }
 
   })
