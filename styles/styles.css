@@ -395,7 +395,8 @@ caption {
   max-height: 100vh;
   flex: 2;
   justify-content: flex-start;
-  overflow-y: scroll
+  overflow-y: scroll;
+  overflow-x: hidden;
 }
 
 .aside--home_wrapper {}
@@ -410,6 +411,18 @@ caption {
 }
 
 .aside--about_wrapper {}
+
+.aside--coding_iframe_wrapper {
+  width: 100%;
+}
+
+.aside--coding_iframe {
+  width: 800px;
+  height: 800px;
+  border: none;
+  transform-origin: 0 0;
+  transform: scale(calc(100cqw/950px));
+}
 
 .footer {
   flex-grow: 0;
