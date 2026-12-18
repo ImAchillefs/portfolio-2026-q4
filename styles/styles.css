@@ -412,17 +412,30 @@ caption {
 
 .aside--about_wrapper {}
 
-.aside--coding_iframe_wrapper {
+.aside--tictactoe_iframe_wrapper {
   container-type: inline-size;
   width: 100%;
 }
 
-.aside--coding_iframe {
-  width: 600px;
-  height: 600px;
+.aside--tictactoe_iframe {
+  width: 1200px;
+  height: 800px;
   border: none;
   transform-origin: 0 0;
-  transform: scale(calc(100cqw/600px));
+  transform: scale(calc(100cqw/1200px));
+}
+
+.aside--calculator_iframe_wrapper {
+  container-type: inline-size;
+  width: 100%;
+}
+
+.aside--calculator_iframe {
+  width: 1200px;
+  height: 800px;
+  border: none;
+  transform-origin: 0 0;
+  transform: scale(calc(100cqw/1200px));
 }
 
 .footer {
