@@ -431,6 +431,7 @@ caption {
 }
 
 .aside--calculator_iframe {
+  background-color: #f7f7f7;
   width: 1280px;
   height: 720px;
   border: none;
