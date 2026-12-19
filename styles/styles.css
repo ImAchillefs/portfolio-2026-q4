@@ -421,8 +421,8 @@ caption {
   width: 1280px;
   height: 720px;
   border: none;
- /* transform-origin: 0 0;
-  transform: scale(calc(100cqw/1280px)); */
+  transform-origin: 0 0;
+  transform: scale(calc(100cqw/1280px));
 }
 
 .aside--calculator_iframe_wrapper {
