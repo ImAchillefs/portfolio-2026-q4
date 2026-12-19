@@ -13,14 +13,20 @@ for (let i = 0; i < navLinks.length; i++) {
     let container = document.getElementById(`container--aside_section--${href}`);
     let isHomeHidden = homeLink.classList.contains("hide");
 
-    if (!isHomeHidden) {
-      homeLink.classList.add("hide");
-      container.classList.remove("hide");
-      tempContainer = container;
+
+    if (e.target.classList.contains("disabled")) {
+      return;
     } else {
-      tempContainer.classList.add("hide");
-      homeLink.classList.remove("hide");
+      if (!isHomeHidden) {
+        homeLink.classList.add("hide");
+        container.classList.remove("hide");
+        tempContainer = container;
+      } else {
+        tempContainer.classList.add("hide");
+        homeLink.classList.remove("hide");
+      }
     }
+
 
   })
 

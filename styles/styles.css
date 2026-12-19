@@ -453,3 +453,8 @@ caption {
 .hide {
   display: none;
 }
+
+.disabled {
+  color: #a7a7a7;
+  text-decoration: line-through;
+}
