@@ -1,4 +1,5 @@
-let tempContainer;
+// Nav Vars
+let tempNavContainer;
 const homeLink = document.getElementById("container--aside_section--home");
 const httpsLinks = document.querySelectorAll('a[href^="https://"]');
 const navLinks = [...document.querySelectorAll('a[href]')].filter(a => /^[a-zA-Z_-]+$/.test(a.getAttribute('href')));
@@ -20,9 +21,9 @@ for (let i = 0; i < navLinks.length; i++) {
       if (!isHomeHidden) {
         homeLink.classList.add("hide");
         container.classList.remove("hide");
-        tempContainer = container;
+        tempNavContainer = container;
       } else {
-        tempContainer.classList.add("hide");
+        tempNavContainer.classList.add("hide");
         homeLink.classList.remove("hide");
       }
     }
@@ -31,3 +32,10 @@ for (let i = 0; i < navLinks.length; i++) {
   })
 
 }
+
+
+// Desktop Layout
+window.addEventListener("resize", () => {
+
+console.log(window.innerWidth);
+})
