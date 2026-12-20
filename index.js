@@ -33,9 +33,19 @@ for (let i = 0; i < navLinks.length; i++) {
 
 }
 
+// Desktop Vars
+const main = document.getElementById("main");
+const asideParentSection = document.querySelector(".aside--section_wrapper")
+const asideHeroWrapper = document.querySelector(".aside--hero_wrapper")
+const asideSections = document.querySelectorAll('[id^="container--aside_section--"]');
+console.log(asideSections)
 
 // Desktop Layout
 window.addEventListener("resize", () => {
-
-console.log(window.innerWidth);
+  if (window.innerWidth > 768) {
+    main.classList.remove("hide");
+    
+  } else if (window.innerWidth <= 768) {
+    main.classList.add("hide");
+  }
 })
