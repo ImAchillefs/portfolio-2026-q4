@@ -34,6 +34,7 @@ for (let i = 0; i < navLinks.length; i++) {
 }
 
 // Desktop Vars
+let removedChildSection = new Array();
 const main = document.getElementById("main");
 const asideParentSection = document.querySelector(".aside--section_wrapper")
 const asideHeroWrapper = document.querySelector(".aside--hero_wrapper")
@@ -44,7 +45,10 @@ console.log(asideSections)
 window.addEventListener("resize", () => {
   if (window.innerWidth > 768) {
     main.classList.remove("hide");
-    
+    for (let i=1; i < asideSections.length; i++) {
+      removedChildSection[i] = asideParentSection.removeChild(asideSections[i]);
+      main.append(removedChildSection[i]);
+    }
   } else if (window.innerWidth <= 768) {
     main.classList.add("hide");
   }
