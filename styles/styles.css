@@ -378,6 +378,12 @@ caption {
   border-right: 0.125rem solid var(--clr-border-light);
 }
 
+@media (min-width: 768px){
+  .aside {
+    max-width: 270px;
+  }
+}
+
 .header {
   flex-grow: 0;
 }
