@@ -25,6 +25,7 @@ html {
   max-height: 100svh;
   min-height: 100svh;
   min-width: 100svw;
+  max-width: 100svw;
   height: 100svh;
   display: flex;
   flex-direction: row;
@@ -405,6 +406,7 @@ caption {
   justify-content: flex-start;
   overflow-y: scroll;
   overflow-x: hidden;
+  scrollbar-width: none;
 }
 
 .aside--home_wrapper {}
@@ -419,6 +421,8 @@ caption {
 }
 
 .aside--about_wrapper {}
+
+.aside--coding_wrapper {}
 
 .aside--tictactoe_iframe_wrapper {
   container-type: inline-size;
@@ -459,8 +463,9 @@ caption {
 .footer--socials_wrapper {}
 
 #main {
-  grow: 1;
   overflow-y: scroll;
+  overflow-x: hidden;
+  scrollbar-width: none;
 }
 
 .hide {
