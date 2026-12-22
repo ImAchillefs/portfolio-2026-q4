@@ -35,28 +35,24 @@ for (let i = 0; i < navLinks.length; i++) {
 }
 
 // Desktop Vars
-let removedChildSection = new Array();
+let windowSize = window.matchMedia("(min-width: 768px)");
 const main = document.getElementById("main");
 const asideParentSection = document.querySelector(".aside--section_wrapper")
 const asideHeroWrapper = document.querySelector(".aside--hero_wrapper")
 const asideSections = document.querySelectorAll('[id^="container--aside_section--"]');
 
 // Desktop Layout
-if (window.matchMedia("(min-width: 768px)").matches) {
-  main.classList.remove("hide");
-  main.append(...asideSections);
-} else {
-  main.classList.add("hide");
-  asideParentSection.prepend(...asideSections);
-}
 
-window.addEventListener('resize', () => {
-  if (window.innerWidth > 768) {
+function handleResponsiveness(windowSize) {
+  if (windowSize.matches) {
     main.classList.remove("hide");
     main.append(...asideSections);
-  } else if (window.innerWidth <= 768) {
+  } else {
     main.classList.add("hide");
     asideParentSection.prepend(...asideSections);
   }
+}
 
-})
+windowSize.addEventListener("change", handleResponsiveness);
+
+handleResponsiveness(windowSize);
