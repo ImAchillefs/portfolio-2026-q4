@@ -1,5 +1,6 @@
 // Nav Vars
 let tempNavContainer;
+const navWrapper = document.getElementById("aside--nav_wrapper");
 const homeLink = document.getElementById("container--aside_section--home");
 const httpsLinks = document.querySelectorAll('a[href^="https://"]');
 const navLinks = [...document.querySelectorAll('a[href]')].filter(a => /^[a-zA-Z_-]+$/.test(a.getAttribute('href')));
@@ -46,7 +47,7 @@ if (window.matchMedia("(min-width: 768px)").matches) {
   main.append(...asideSections);
 } else {
   main.classList.add("hide");
-  asideParentSection.append(...asideSections);
+  asideParentSection.prepend(...asideSections);
 }
 
 window.addEventListener('resize', () => {
@@ -55,7 +56,7 @@ window.addEventListener('resize', () => {
     main.append(...asideSections);
   } else if (window.innerWidth <= 768) {
     main.classList.add("hide");
-    asideParentSection.append(...asideSections);
+    asideParentSection.prepend(...asideSections);
   }
 
 })
