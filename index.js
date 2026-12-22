@@ -41,16 +41,21 @@ const asideHeroWrapper = document.querySelector(".aside--hero_wrapper")
 const asideSections = document.querySelectorAll('[id^="container--aside_section--"]');
 
 // Desktop Layout
-//if (window.innerWidth > 768) {
-//  main.classList.remove("hide");
-//  for (let i=0; i < asideSections.length; i++) {
-//    removedChildSection[i] = asideParentSection.removeChild(asideSections[i]);
-//  }
-//  main.append(...removedChildSection);
-//} else if (window.innerWidth <= 768) {
-//  main.classList.add("hide");
-//  for (let i=0; i < asideSections.length; i++) {
-//    removedChildSection[i] = main.removeChild(asideSections[i]);
-//  }
-//    asideParentSection.append(...removedChildSection);
-//}
+if (window.matchMedia("(min-width: 768px)").matches) {
+  main.classList.remove("hide");
+  main.append(...asideSections);
+} else {
+  main.classList.add("hide");
+  asideParentSection.append(...asideSections);
+}
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    main.classList.remove("hide");
+    main.append(...asideSections);
+  } else if (window.innerWidth <= 768) {
+    main.classList.add("hide");
+    asideParentSection.append(...asideSections);
+  }
+
+})
