@@ -50,6 +50,8 @@ html, *, *:before, *:after {
 .aside--photography_hero_wrapper,
 .aside--video_editing_hero_wrapper {
   gap: var(--size-spacing-s);
+  display: flex;
+  flex-direction: column;
 }
 
 .aside--header,
