@@ -14,23 +14,6 @@ html, *, *:before, *:after {
   font-family: "intel one mono", monospace;
 }
 
-html {
-  min-height: 100svh;
-  height: 100svh;
-}
-
-.body {
-  background-color: var(--clr-bg-dark);
-  color: var(--clr-txt-light);
-  max-height: 100svh;
-  min-height: 100svh;
-  min-width: 100svw;
-  max-width: 100svw;
-  height: 100svh;
-  display: flex;
-  flex-direction: row;
-}
-
 .aside,
 .aside--section_wrapper,
 .aside--home_wrapper,
@@ -45,8 +28,6 @@ html {
   flex-direction: column;
 }
 
-
-.aside--home_wrapper,
 .aside--hero_wrapper,
 .aside--about_wrapper,
 .aside--coding_wrapper,
@@ -72,10 +53,27 @@ html {
 
 .aside--header,
 .footer {
-  padding-left: var(--size-spacing-l);
-  padding-right: var(--size-spacing-l);
-  padding-top: var(--size-spacing-m);
-  padding-bottom: var(--size-spacing-m);
+  padding-left: var(--size-spacing-m);
+  padding-right: var(--size-spacing-m);
+  padding-top: var(--size-spacing-s);
+  padding-bottom: var(--size-spacing-s);
+}
+
+html {
+  min-height: 100svh;
+  height: 100svh;
+}
+
+.body {
+  background-color: var(--clr-bg-dark);
+  color: var(--clr-txt-light);
+  max-height: 100svh;
+  min-height: 100svh;
+  min-width: 100svw;
+  max-width: 100svw;
+  height: 100svh;
+  display: flex;
+  flex-direction: row;
 }
 
 .aside {
@@ -107,6 +105,14 @@ html {
   overflow-y: scroll;
   overflow-x: hidden;
   scrollbar-width: none;
+}
+
+.aside--home_wrapper {
+  gap: var(--size-spacing-xl);
+  padding-left: var(--size-spacing-h);
+  padding-right: var(--size-spacing-h);
+  margin-top: var(--size-spacing-xxl);
+  margin-bottom: var(--size-spacing-xxl);
 }
 
 .aside--nav_links {
