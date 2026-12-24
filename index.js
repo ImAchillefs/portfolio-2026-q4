@@ -1,14 +1,5 @@
-let mobileWindowSize = window.matchMedia("(max-width: 768px)");
-
-function isNavHidden(mobileWindowSize){
-  if (mobileWindowSize.matches) {
-    navWrapper.classList.add("hide");
-  } else {
-    navWrapper.classList.remove("hide");
-  }
-}
-
-
+// __VARIABLES__ //
+//
 // Nav Vars //
 let tempNavContainer;
 const navWrapper = document.getElementById("aside--nav_wrapper");
@@ -17,10 +8,30 @@ const homeLink = document.getElementById("container--aside_section--home");
 const navLinks = [...document.querySelectorAll('a[href]')].filter(a => /^[a-zA-Z_-]+$/.test(a.getAttribute('href')));
 let currentSection = homeLink;
 let prevSection;
+//
+//
+// Desktop Vars //
+let windowSize = window.matchMedia("(min-width: 768px)");
+const main = document.getElementById("main");
+const asideParentSection = document.querySelector(".aside--section_wrapper")
+const asideHeroWrapper = document.querySelector(".aside--hero_wrapper")
+const asideSections = document.querySelectorAll('[id^="container--aside_section--"]');
 
+
+
+
+// __Logic__ //
+//
 // Nav logic //
-for (let i = 0; i < navLinks.length; i++) {
+function hideNav() {
+  if (main.classList.contains("hide") && homeLink.classList.contains("hide")) {
+    navWrapper.classList.add("hide");
+  } else {
+    navWrapper.classList.remove("hide");
+  }
+}
 
+for (let i = 0; i < navLinks.length; i++) {
   navLinks[i].addEventListener("click", (e) => {
     e.preventDefault();
     let hrefIndex = e.target.href.split("/").length-1;
@@ -34,26 +45,23 @@ for (let i = 0; i < navLinks.length; i++) {
       prevSection = currentSection;
       container.classList.toggle("hide");
       currentSection = container;
+      hideNav();
     }
 
   })
 
 }
-
-// Desktop Vars //
-let windowSize = window.matchMedia("(min-width: 768px)");
-const main = document.getElementById("main");
-const asideParentSection = document.querySelector(".aside--section_wrapper")
-const asideHeroWrapper = document.querySelector(".aside--hero_wrapper")
-const asideSections = document.querySelectorAll('[id^="container--aside_section--"]');
-
+//
+//
 // Desktop Layout //
 function handleResponsiveness(windowSize) {
   if (windowSize.matches) {
     main.classList.remove("hide");
+    navWrapper.classList.remove("hide");
     main.append(...asideSections);
   } else {
     main.classList.add("hide");
+    hideNav();
     asideParentSection.prepend(...asideSections);
   }
 }
