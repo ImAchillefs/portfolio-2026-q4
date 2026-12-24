@@ -132,19 +132,20 @@ html {
 }
 
 .aside--tictactoe_iframe_wrapper {
-  container-type: inline-size;
   width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
 }
 
 .aside--tictactoe_iframe {
   width: 1280px;
   height: 720px;
-  border: none;
+  border: 0;
   transform-origin: 0 0;
-  transform: scale(calc(100cqw/1280px));
 }
 
-.aside--calculator_iframe_wrapper {
+/* .aside--calculator_iframe_wrapper {
   container-type: inline-size;
   width: 100%;
 }
@@ -157,7 +158,7 @@ html {
   transform-origin: 0 0;
   transform: scaleY(calc(100cqw/1280px));
   transform: scaleX(calc(100cqw/1280px));
-}
+} */
 
 .footer {
   flex-grow: 0;

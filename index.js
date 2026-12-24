@@ -16,8 +16,13 @@ const main = document.getElementById("main");
 const asideParentSection = document.querySelector(".aside--section_wrapper")
 const asideHeroWrapper = document.querySelector(".aside--hero_wrapper")
 const asideSections = document.querySelectorAll('[id^="container--aside_section--"]');
-
-
+//
+//
+// iFrame Vars //
+const tictactoeIframeWrapper = document.querySelector(".aside--tictactoe_iframe_wrapper");
+const tictactoeIframe = document.querySelector(".aside--tictactoe_iframe");
+const calculatorIframeWrapper = document.querySelector(".aside--calculator_iframe_wrapper");
+const calculatorIframe = document.querySelector(".aside--calculator_iframe");
 
 
 // __Logic__ //
@@ -69,4 +74,22 @@ function handleResponsiveness(windowSize) {
 windowSize.addEventListener("change", handleResponsiveness);
 
 handleResponsiveness(windowSize);
+//
+//
+// iFrame Scaling //
+function iFrameScale(iFrame, iFrameWrapper) {
+  const scale = iFrameWrapper.offsetWidth / 1280;
 
+  if (scale < 1) {
+    iFrame.style.transform = `scale(${scale})`;
+    iFrameWrapper.style.height = `${720 * scale}px`;
+  } else {
+    iFrame.style.transform = 'none';
+    iFrameWrapper.style.height = `${720}px`;
+  }
+}
+
+window.addEventListener("resize", iFrameScale(tictactoeIframe, tictactoeIframeWrapper));
+window.addEventListener("load", iFrameScale(tictactoeIframe, tictactoeIframeWrapper));
+window.addEventListener("resize", iFrameScale(calculatorIframe, calculatorIframeWrapper));
+window.addEventListener("load", iFrameScale(calculatorIframe, calculatorIframeWrapper));
