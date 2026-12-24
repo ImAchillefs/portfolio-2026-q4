@@ -145,20 +145,20 @@ html {
   transform-origin: 0 0;
 }
 
-/* .aside--calculator_iframe_wrapper {
-  container-type: inline-size;
+.aside--calculator_iframe_wrapper {
   width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
 }
 
 .aside--calculator_iframe {
-  background-color: #f7f7f7;
+  background-color: #a7a7a7;
   width: 1280px;
   height: 720px;
-  border: none;
+  border: 0;
   transform-origin: 0 0;
-  transform: scaleY(calc(100cqw/1280px));
-  transform: scaleX(calc(100cqw/1280px));
-} */
+} 
 
 .footer {
   flex-grow: 0;
