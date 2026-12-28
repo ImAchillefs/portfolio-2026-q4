@@ -28,11 +28,12 @@ const codingSection = document.getElementById("container--aside_section--coding"
 // __Logic__ //
 //
 //
-// Frame Scaling //
+// iFrame Scaling //
 //
 //
 function iFrameScale(iFrame, iFrameWrapper) {
   const scale = iFrameWrapper.offsetWidth / 1280;
+
   iFrame.style.transform = `scale(${scale})`;
   iFrameWrapper.style.height = `${720 * scale}px`;
 }
@@ -42,6 +43,7 @@ let prevWidth = tictactoeIframeWrapper.offsetWidth;
 new ResizeObserver(() => {
   if (tictactoeIframeWrapper.offsetWidth !== prevWidth) {
     prevWidth = tictactoeIframeWrapper.offsetWidth;
+    console.log(tictactoeIframeWrapper.clientWidth,prevWidth)
     iFrameScale(tictactoeIframe, tictactoeIframeWrapper)
     iFrameScale(calculatorIframe, calculatorIframeWrapper)
   }

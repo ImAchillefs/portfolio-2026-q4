@@ -133,12 +133,12 @@ html {
 
 .aside--tictactoe_iframe_wrapper {
   width: 100%;
-  max-width: 100%;
   overflow: hidden;
   position: relative;
 }
 
 .aside--tictactoe_iframe {
+  position: absolute;
   width: 1280px;
   height: 720px;
   border: 0;
@@ -147,12 +147,12 @@ html {
 
 .aside--calculator_iframe_wrapper {
   width: 100%;
-  max-width: 100%;
   overflow: hidden;
   position: relative;
 }
 
 .aside--calculator_iframe {
+  position: absolute;
   background-color: #a7a7a7;
   width: 1280px;
   height: 720px;
