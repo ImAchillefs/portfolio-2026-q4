@@ -28,18 +28,24 @@ const codingSection = document.getElementById("container--aside_section--coding"
 // __Logic__ //
 //
 //
-// iFrame Scaling //
+// Frame Scaling //
+//
+//
 function iFrameScale(iFrame, iFrameWrapper) {
   const scale = iFrameWrapper.offsetWidth / 1280;
-
-  if (scale < 1) {
-    iFrame.style.transform = `scale(${scale})`;
-    iFrameWrapper.style.height = `${720 * scale}px`;
-  } else {
-    iFrame.style.transform = 'none';
-    iFrameWrapper.style.height = `${720}px`;
-  }
+  iFrame.style.transform = `scale(${scale})`;
+  iFrameWrapper.style.height = `${720 * scale}px`;
 }
+
+let prevWidth = tictactoeIframeWrapper.offsetWidth;
+
+new ResizeObserver(() => {
+  if (tictactoeIframeWrapper.offsetWidth !== prevWidth) {
+    prevWidth = tictactoeIframeWrapper.offsetWidth;
+    iFrameScale(tictactoeIframe, tictactoeIframeWrapper)
+    iFrameScale(calculatorIframe, calculatorIframeWrapper)
+  }
+}).observe(tictactoeIframeWrapper);
 //
 //
 // Nav logic //
@@ -66,10 +72,6 @@ for (let i = 0; i < navLinks.length; i++) {
       container.classList.toggle("hide");
       currentSection = container;
       hideNav();
-      if (container.isEqualNode(codingSection)) {
-        iFrameScale(tictactoeIframe, tictactoeIframeWrapper)
-        iFrameScale(calculatorIframe, calculatorIframeWrapper)
-      }
     }
 
   })
