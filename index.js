@@ -29,7 +29,18 @@ const codingSection = document.getElementById("container--aside_section--coding"
 // Share Site Vars //
 const btnShare = document.getElementById("btn--share");
 const shareBtnConfirmationModal = document.getElementById("dialog--share_btn_confirmation");
-
+// Theme Switch Vars //
+const btnThemeSwitch = document.getElementById("btn--theme_switch");
+const root = document.querySelector(":root");
+const darkModeIcon = document.getElementById("icon--dark_mode");
+const lightModeIcon = document.getElementById("icon--light_mode");
+const shareIcon = btnShare.querySelector("svg");
+const githubIcon = document.getElementById("btn--github").querySelector("svg");
+const instagramIcon = document.getElementById("btn--instagram").querySelector("svg");
+const shareIconPaths = shareIcon.querySelectorAll("path");
+const githubIconPaths = githubIcon.querySelectorAll("path");
+const instagramIconPaths = instagramIcon.querySelectorAll("path");
+let switchTheme = true;
 
 // __Logic__ //
 //
@@ -115,3 +126,28 @@ btnShare.addEventListener("click", (e) => {
 shareBtnConfirmationModal.addEventListener("click", () => {
   shareBtnConfirmationModal.close()
 });
+//
+//
+// Theme Switch // 
+btnThemeSwitch.addEventListener("click", () => {
+  darkModeIcon.classList.toggle("hide");
+  lightModeIcon.classList.toggle("hide");
+  root.classList.toggle("light");
+  if (switchTheme) {
+    switchTheme = !switchTheme;
+    shareIcon.setAttribute("color", "#171717")
+    githubIcon.setAttribute("color", "#171717")
+    instagramIcon.setAttribute("color", "#171717")
+    shareIconPaths.forEach(i => i.setAttribute("stroke", "#171717"));
+    githubIconPaths.forEach(i => i.setAttribute("stroke", "#171717"));
+    instagramIconPaths.forEach(i => i.setAttribute("stroke", "#171717"));
+  } else {
+    switchTheme = !switchTheme;
+    shareIcon.setAttribute("color", "#f7f7f7")
+    githubIcon.setAttribute("color", "#f7f7f7")
+    instagramIcon.setAttribute("color", "#f7f7f7")
+    shareIconPaths.forEach(i => i.setAttribute("stroke", "#f7f7f7"));
+    githubIconPaths.forEach(i => i.setAttribute("stroke", "#f7f7f7"));
+    instagramIconPaths.forEach(i => i.setAttribute("stroke", "#f7f7f7"));
+  }
+})

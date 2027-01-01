@@ -68,8 +68,8 @@ html {
 }
 
 .body {
-  background-color: var(--clr-bg-dark);
-  color: var(--clr-txt-light);
+  background-color: var(--clr-bg);
+  color: var(--clr-txt);
   max-height: 100svh;
   min-height: 100svh;
   min-width: 100svw;
@@ -84,8 +84,8 @@ html {
   max-height: 100svh;
   height: 100svh;
   justify-content: space-between;
-  border-right: 0.125rem solid var(--clr-border-light);
-  border-left: 0.125rem solid var(--clr-border-light);
+  border-right: 0.125rem solid var(--clr-border);
+  border-left: 0.125rem solid var(--clr-border);
 }
 
 @media (min-width: 768px) {
@@ -99,7 +99,7 @@ html {
 }
 
 .aside--header {
-  border-bottom: 0.125rem solid var(--clr-border-light);
+  border-bottom: 0.125rem solid var(--clr-border);
   max-height: max-content;
   display: flex;
   justify-content: space-between;
@@ -135,7 +135,7 @@ html {
 
 .aside--nav_links {
   font-size: var(--size-txt-h6);
-  font-weight: var(--light);
+  font-weight: var(-);
 }
 
 @media (min-width: 768px) {
@@ -177,7 +177,7 @@ html {
   flex-grow: 0;
   display: flex;
   justify-content: space-between;
-  border-top: 0.125rem solid var(--clr-border-light);
+  border-top: 0.125rem solid var(--clr-border);
   max-height: max-content;
   gap: var(--size-spacing-xxs);
   align-items: center;
@@ -188,9 +188,9 @@ html {
 }
 
 #dialog--share_btn_confirmation {
-  background-color: var(--clr-bg-dark);
-  color: var(--clr-txt-light);
-  border: 0.125rem solid var(--clr-border-light);
+  background-color: var(--clr-bg);
+  color: var(--clr-txt);
+  border: 0.125rem solid var(--clr-border);
 
 }
 

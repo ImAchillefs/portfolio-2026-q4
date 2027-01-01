@@ -29,6 +29,25 @@
 
 
 /* ==========================================================
+     Dark - theme mode 
+   ========================================================== */
+  :root {
+    --clr-bg: var(--clr-primary-dark);
+    --clr-txt: var(--clr-primary-light);
+    --clr-border: var(--clr-primary-light);
+  }
+
+/* ==========================================================
+     Light - theme mode 
+   ========================================================== */
+  .light {
+    --clr-bg: var(--clr-primary-light);
+    --clr-txt: var(--clr-primary-dark);
+    --clr-border: var(--clr-primary-dark);
+  }
+
+
+/* ==========================================================
      MOBILE - sizes and spacing 
    ========================================================== */
 
