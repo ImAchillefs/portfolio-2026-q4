@@ -60,7 +60,6 @@ html, *, *:before, *:after {
   padding-right: var(--size-spacing-m);
   padding-top: var(--size-spacing-s);
   padding-bottom: var(--size-spacing-s);
-  gap: var(--size-spacing-xxs);
 }
 
 html {
@@ -91,7 +90,7 @@ html {
 
 @media (min-width: 768px) {
   .aside {
-    min-width: 16rem;
+    min-width: 20rem;
   }
 }
 
@@ -102,10 +101,18 @@ html {
 .aside--header {
   border-bottom: 0.125rem solid var(--clr-border-light);
   max-height: max-content;
+  display: flex;
+  justify-content: space-between;
 }
 
 #header--logo {
   font-size: var(--size-txt-body-large);
+}
+
+#btn--theme_switch {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
 }
 
 .aside--section_wrapper {
@@ -172,6 +179,8 @@ html {
   justify-content: space-between;
   border-top: 0.125rem solid var(--clr-border-light);
   max-height: max-content;
+  gap: var(--size-spacing-xxs);
+  align-items: center;
 }
 
 #btn--share:hover {
@@ -191,7 +200,6 @@ html {
 
 @media (min-width: 768px) {
   .footer {
-    flex-direction: column;
     justify-content: space-between;
     gap: var(--size-spacing-s);
   }
