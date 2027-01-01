@@ -24,6 +24,12 @@ const tictactoeIframe = document.querySelector(".aside--tictactoe_iframe");
 const calculatorIframeWrapper = document.querySelector(".aside--calculator_iframe_wrapper");
 const calculatorIframe = document.querySelector(".aside--calculator_iframe");
 const codingSection = document.getElementById("container--aside_section--coding");
+//
+//
+// Share Site Vars //
+const btnShare = document.getElementById("btn--share");
+const shareBtnConfirmationModal = document.getElementById("dialog--share_btn_confirmation");
+
 
 // __Logic__ //
 //
@@ -97,3 +103,15 @@ windowSize.addEventListener("change", handleResponsiveness);
 handleResponsiveness(windowSize);
 //
 //
+// Share Site //
+btnShare.addEventListener("click", (e) => {
+  e.preventDefault();
+  navigator.clipboard.writeText(window.location.href);
+
+  shareBtnConfirmationModal.showModal();
+})
+
+
+shareBtnConfirmationModal.addEventListener("click", () => {
+  shareBtnConfirmationModal.close()
+});
